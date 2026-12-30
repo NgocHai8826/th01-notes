@@ -8,13 +8,18 @@ import NoteFormScreen from "./src/screens/NoteFormScreen";
 const INITIAL_NOTES = [
   {
     id: "1",
-    title: "Ôn tập React Native Bài 1",
-    content: "Tổ chức component tái sử dụng, props, state với useState và hiển thị danh sách bằng FlatList.",
+    title: "Lịch tập luyện trong tuần",
+    content: "Thứ 2 & Thứ 5: Chạy bộ 5km công viên + giãn cơ 15 phút.\nThứ 3 & Thứ 6: Tập thân trên (hít đất 4 hiệp, kéo xà 4 hiệp, plank 3 phút).",
   },
   {
     id: "2",
-    title: "Checklist nộp bài TH01",
-    content: "Kiểm tra đủ 3 màn hình, test nhập chuỗi rỗng, chạy thử trên Expo Go và cập nhật README.md trước khi push GitHub.",
+    title: "Chuẩn bị đồ chơi thể thao",
+    content: "Mang giày chạy bộ, bình nước 1 lít, khăn thấm mồ hôi, băng cổ tay và áo thay sau buổi tập.",
+  },
+  {
+    id: "3",
+    title: "Mục tiêu thể lực tháng này",
+    content: "Chạy 5km dưới 28 phút, duy trì ít nhất 4 buổi tập/tuần và ngủ đủ 7 tiếng để phục hồi cơ.",
   },
 ];
 
